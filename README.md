@@ -5,7 +5,7 @@ a tool to get endpoints of a website with your own custom wordlists .(Kindly use
 
 pip3 install -r requirements.txt
 
-or
+or use : 
 
 pip3 install requests
 pip3 install pyfiglet
